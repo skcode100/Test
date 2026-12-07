@@ -4,10 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        nav{
+            background-color: #d1d4d1;
+            padding: 10px;
+            
+        }
+        li{
+            display: inline;
+            margin-right: 10px;
+        }
+        a{
+            text-decoration: none;
+            color: #333;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        p{
+            margin: 10px 0;
+            font-family:'Times New Roman', Times, serif;
+            font-size: 16px;
+            font-weight: 400;
+        }
+    </style>
+
 </head>
 <body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h3>Home</h3>
+        <p>This is the home page.</p>
+    </section>
+
     <p>HTML is a markup language used for creating web pages.</p>
     <p>CSS is a style sheet language used for describing the presentation of a document written in HTML.</p>
     <p>JS is a programming language used for creating interactive web pages.</p>
+
+    <section id="about">
+        <h3>About</h3>
+        <p>This is the about page.</p>
+        <p>About page typically contains information about the website or the organization behind it. It may include details such as the mission, vision, history, team members, and contact information. The about page is an important part of a website as it helps visitors understand the purpose and values of the organization.</p>
+    </section>
+
+    <section id="contact">
+        <h3>Contact</h3>
+        <p>This is the contact page.</p>
+        <p>The contact page is a section of a website that provides visitors with information on how to get in touch with the organization or individual behind the website. It typically includes a contact form, email address, phone number, physical address, and links to social media profiles. The contact page is an essential part of a website as it allows visitors to reach out for inquiries, support, or feedback.</p>
+    </section>
 </body>
 </html>
